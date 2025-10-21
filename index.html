@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" class=""><head><script>window.livecodes = window.livecodes || {};</script><title>Untitled Project</title><meta name="title" content="Untitled Project"><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="stylesheet" href="./style.css"><script src="https://cdn.jsdelivr.net/npm/es-module-shims@1.10.0/dist/es-module-shims.js" async=""></script><script type="importmap">{
+  "imports": {}
+}</script></head><body>
+
+
+  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dump Money Solution - Welcome</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --primary-color: #4f46e5;
+        --primary-hover: #4338ca;
+        --text-color: #111827;
+        --text-light: #6b7280;
+        --border-color: #d1d5db;
+        --background-color: #f9fafb;
+        --card-background: #ffffff;
+        --font-family: 'Inter', sans-serif;
+        --border-radius: 0.75rem;
+        --box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+      }
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        font-family: var(--font-family);
+        background-color: var(--background-color);
+        color: var(--text-color);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        padding: 2rem 1rem;
+      }
+      .portal-container {
+        width: 100%;
+        max-width: 900px;
+        text-align: center;
+      }
+      .portal-container h1 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: var(--text-color);
+        margin-bottom: 0.75rem;
+      }
+      .portal-container p {
+        font-size: 1.125rem;
+        color: var(--text-light);
+        margin-bottom: 3rem;
+      }
+      .portal-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+      }
+      .portal-card {
+        background-color: var(--card-background);
+        border: 1px solid var(--border-color);
+        border-radius: var(--border-radius);
+        padding: 2rem;
+        text-decoration: none;
+        color: var(--text-color);
+        box-shadow: var(--box-shadow);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+      .portal-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+        border-color: var(--primary-color);
+      }
+      .portal-card .icon {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+        line-height: 1;
+      }
+      .portal-card h3 {
+        font-size: 1.25rem;
+        font-weight: 600;
+      }
+      
+      #shopkeeper-portal-card {
+          background-color: #eef2ff;
+          border-color: #818cf8;
+      }
+      @media (max-width: 768px) {
+        body { padding: 1rem; }
+        .portal-container h1 { font-size: 2rem; }
+        .portal-container p { font-size: 1rem; margin-bottom: 2rem; }
+        .portal-grid { grid-template-columns: 1fr; }
+      }
+    </style>
+  <link rel="stylesheet" href="/index.css">
+
+  
+    <div class="portal-container">
+      <h1>Welcome to Dump Money Solution</h1>
+      <p>Please select your role to continue</p>
+      <div class="portal-grid">
+        <a href="./shopkeeper.html" class="portal-card" id="shopkeeper-portal-card">
+          <div class="icon">🏪</div>
+          <h3>Shopkeeper Panel</h3>
+        </a>
+        <a href="./admin.html" class="portal-card">
+          <div class="icon">👑</div>
+          <h3>Admin Panel</h3>
+        </a>
+        <a href="./customer.html" class="portal-card">
+          <div class="icon">🛍️</div>
+          <h3>Customer Portal</h3>
+        </a>
+        <a href="./salesman.html" class="portal-card">
+          <div class="icon">🧑‍💼</div>
+          <h3>Salesman Panel</h3>
+        </a>
+        <a href="./delivery.html" class="portal-card">
+          <div class="icon">🛵</div>
+          <h3>Delivery Panel</h3>
+        </a>
+      </div>
+    </div>
+  <script type="module" src="/index.tsx"></script>
+
+<script src="./script.js"></script></body></html>
